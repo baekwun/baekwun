@@ -1,4 +1,4 @@
-<img src="https://media.licdn.com/dms/image/v2/D5616AQFiC47LuDthvA/profile-displaybackgroundimage-shrink_350_1400/profile-displaybackgroundimage-shrink_350_1400/0/1728823962797?e=1764806400&v=beta&t=LyCffwboETrcKnyxYhIfnlXBEA8hb4EB672zvQRyOg4" alt="Banner" width="100%">
+<img src="https://media.licdn.com/dms/image/v2/D5616AQFiC47LuDthvA/profile-displaybackgroundimage-shrink_350_1400/profile-displaybackgroundimage-shrink_350_1400/0/1728823962797?e=1772064000&v=beta&t=X0ggERdcUnFjrS-Q8MCWoIFc30s5QJDDSZ-sxpvzzQE" alt="Banner" width="100%">
 
 <h1 align="center">👋 Hi, I'm <span style="color:#4F8CC9;">Kyn Mendoza</span></h1>
 <h3 align="center">Frontend Developer • System Administrator</h3>
