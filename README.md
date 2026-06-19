@@ -7,7 +7,7 @@
 
 ### 🧾 About Me
 - 🎓 **BS in Information Technology**, *PHINMA University of Pangasinan*  
-- 💼 Currently working as a **System Administrator**  
+- 💼 Currently working as a **System Administrator** — October 14, 2024-Present
 - 🌱 Learning **UX/UI Design**  
 - 🧰 Mainly using **HTML**, **CSS**, **JavaScript**, and **SQL**  
 - 📫 Reach me at: [Kyme.business@gmail.com](mailto:Kyme.business@gmail.com)
