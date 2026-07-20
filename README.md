@@ -11,6 +11,7 @@
 - 🌱 Learning **UX/UI Design**  
 - 🧰 Mainly using **HTML**, **CSS**, **JavaScript**, and **SQL**  
 - 📫 Reach me at: [Kyme.business@gmail.com](mailto:Kyme.business@gmail.com)
+- 📂 check out my Portfolio: [kyme.me](https://baekwun.github.io/)
 
 ---
 
