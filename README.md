@@ -6,12 +6,13 @@
 ---
 
 ### 🧾 About Me
-- 🎓 **BS in Information Technology**, *PHINMA University of Pangasinan*  
-- 💼 Currently working as a **System Administrator** — October 14, 2024-Present
-- 🌱 Learning **UX/UI Design**  
-- 🧰 Mainly using **HTML**, **CSS**, **JavaScript**, and **SQL**  
+
+- 🎓 **BS in Information Technology**, *PHINMA University of Pangasinan*
+- 💼 Currently working as a **System Administrator** — October 14, 2024–Present
+- 🌱 Learning **UX/UI Design** and interested in **IT Support, Hardware Support, Windows, Windows Server, Active Directory, Networking, and Linux**
+- 🧰 Mainly using **HTML**, **CSS**, **JavaScript**, and **SQL**
 - 📫 Reach me at: [Kyme.business@gmail.com](mailto:Kyme.business@gmail.com)
-- 📂 check out my Portfolio: [kyme.me](https://baekwun.github.io/)
+- 📂 Check out my Portfolio: [kyme.me](https://baekwun.github.io/)
 
 ---
 
@@ -40,7 +41,4 @@
 </a>
 <a href="https://instagram.com/baekwun" target="_blank">
   <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" height="30" />
-</a>
-<a href="https://dribbble.com/baekwun" target="_blank">
-  <img src="https://img.shields.io/badge/Dribbble-EA4C89?style=for-the-badge&logo=dribbble&logoColor=white" height="30" />
 </a>
