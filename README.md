@@ -8,7 +8,7 @@
 ### 🧾 About Me
 
 - 🎓 **BS in Information Technology**, *PHINMA University of Pangasinan*
-- 💼 Currently working as a **System Administrator** — October 14, 2024–Present
+- 💼 Worked at Guanzon Merchandising Corp. as **System Administrator** — October 14, 2024 – November 14, 2026
 - 🌱 Learning **UX/UI Design** and interested in **IT Support, Hardware Support, Windows, Windows Server, Active Directory, Networking, and Linux**
 - 🧰 Mainly using **HTML**, **CSS**, **JavaScript**, and **SQL**
 - 📫 Reach me at: [Kyme.business@gmail.com](mailto:Kyme.business@gmail.com)
